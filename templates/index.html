@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Ajouter une personne</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="card">
+        <h2>Ajouter une personne</h2>
+
+        <form method="post" action="/add">
+            <label>Prénom</label>
+            <input name="first_name" required>
+
+            <label>Nom</label>
+            <input name="last_name" required>
+
+            <label>Date de naissance</label>
+            <input type="date" name="birth_date" required>
+
+            <button type="submit">Enregistrer</button>
+        </form>
+
+        <a href="/search">Rechercher une personne</a>
+    </div>
+</body>
+</html>
